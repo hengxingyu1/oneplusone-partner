@@ -1,0 +1,106 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1024 1024" width="1024" height="1024">
+  <defs>
+    <linearGradient id="bgGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#FFFFFF"/>
+      <stop offset="100%" stop-color="#FFF5EE"/>
+    </linearGradient>
+    <filter id="iconShadow" x="-10%" y="-8%" width="120%" height="122%">
+      <feDropShadow dx="0" dy="18" stdDeviation="24" flood-color="#5A241C" flood-opacity="0.14"/>
+    </filter>
+  </defs>
+
+  <!-- macOS App Icon Squircle Canvas -->
+  <rect x="76" y="76" width="872" height="872" rx="196" fill="url(#bgGrad)" stroke="#F4DFD5" stroke-width="4" filter="url(#iconShadow)"/>
+
+  <!-- Bold, Icon-Optimized Hugging Arms -->
+  <g fill="none" stroke="#E03B2F" stroke-width="14" stroke-linecap="round" stroke-linejoin="round">
+    <path d="
+      M 786 410
+      C 796 346, 796 274, 764 220
+      C 726 158, 636 144, 510 148
+      C 356 152, 260 186, 218 274
+      C 182 350, 180 444, 184 522
+      C 188 614, 198 708, 248 776
+      C 298 844, 392 868, 520 864
+      C 644 860, 728 830, 764 756
+      C 786 710, 788 662, 782 614
+    "/>
+    <path d="
+      M 702 390
+      C 708 340, 706 286, 684 252
+      C 656 210, 594 206, 510 210
+      C 394 214, 320 242, 290 308
+      C 262 368, 262 448, 264 520
+      C 266 598, 276 678, 314 728
+      C 352 778, 424 794, 518 790
+      C 614 786, 668 758, 690 706
+      C 704 672, 704 640, 698 612
+    "/>
+    <path d="
+      M 702 390
+      C 686 402, 672 418, 677 430
+      C 682 440, 698 432, 708 422
+      C 708 444, 710 468, 720 470
+      C 730 471, 733 448, 734 432
+      C 736 456, 739 478, 749 478
+      C 759 478, 761 454, 761 434
+      C 763 452, 767 468, 776 465
+      C 785 462, 786 438, 786 410
+    "/>
+    <path d="
+      M 698 612
+      C 682 600, 668 584, 673 572
+      C 678 562, 695 570, 705 581
+      C 705 558, 707 534, 717 532
+      C 727 531, 730 554, 731 570
+      C 733 546, 736 524, 746 524
+      C 756 524, 758 548, 758 568
+      C 760 550, 764 534, 773 537
+      C 782 540, 783 570, 782 614
+    "/>
+  </g>
+
+  <!-- Centered "one / PLUS / one" optimized for App Icon -->
+  <g transform="translate(-8, 4)">
+    <!-- Warm yellow radiating sparkles around "PLUS" -->
+    <g stroke="#F7C942" stroke-width="11" stroke-linecap="round">
+      <line x1="342" y1="418" x2="352" y2="434"/>
+      <line x1="416" y1="406" x2="420" y2="424"/>
+      <line x1="494" y1="403" x2="494" y2="422"/>
+      <line x1="572" y1="408" x2="567" y2="426"/>
+      <line x1="640" y1="426" x2="627" y2="440"/>
+
+      <line x1="342" y1="596" x2="352" y2="580"/>
+      <line x1="416" y1="608" x2="420" y2="590"/>
+      <line x1="494" y1="611" x2="494" y2="592"/>
+      <line x1="572" y1="606" x2="567" y2="588"/>
+      <line x1="640" y1="588" x2="627" y2="574"/>
+    </g>
+
+    <!-- Top "one" -->
+    <g fill="none" stroke="#E03B2F" stroke-width="13" stroke-linecap="round" stroke-linejoin="round" transform="translate(402, 298)">
+      <path d="M 32 14 C 12 14, 4 40, 16 56 C 28 70, 52 60, 52 38 C 52 18, 42 14, 32 14 Z"/>
+      <path d="M 74 64 L 76 16 M 76 32 C 86 12, 112 12, 116 32 L 118 64"/>
+      <path d="M 140 42 C 158 42, 176 34, 174 20 C 172 10, 146 10, 140 28 C 134 48, 146 66, 174 60"/>
+    </g>
+
+    <!-- Center Hero "PLUS" -->
+    <g fill="none" stroke="#E03B2F" stroke-width="18" stroke-linecap="round" stroke-linejoin="round">
+      <!-- P -->
+      <path d="M 358 558 C 357 524, 358 486, 360 456 C 384 454, 408 460, 408 484 C 408 508, 384 514, 359 512"/>
+      <!-- L -->
+      <path d="M 438 457 C 437 490, 436 524, 437 557 C 454 557, 470 556, 486 557"/>
+      <!-- U -->
+      <path d="M 510 457 C 509 494, 509 536, 524 551 C 538 564, 560 558, 564 534 C 567 510, 566 482, 566 457"/>
+      <!-- S -->
+      <path d="M 632 470 C 620 454, 594 454, 592 474 C 590 494, 634 500, 634 529 C 634 556, 602 564, 588 545"/>
+    </g>
+
+    <!-- Bottom "one" -->
+    <g fill="none" stroke="#E03B2F" stroke-width="13" stroke-linecap="round" stroke-linejoin="round" transform="translate(402, 636)">
+      <path d="M 32 14 C 12 14, 4 40, 16 56 C 28 70, 52 60, 52 38 C 52 18, 42 14, 32 14 Z"/>
+      <path d="M 74 64 L 76 16 M 76 32 C 86 12, 112 12, 116 32 L 118 64"/>
+      <path d="M 140 42 C 158 42, 176 34, 174 20 C 172 10, 146 10, 140 28 C 134 48, 146 66, 174 60"/>
+    </g>
+  </g>
+</svg>
